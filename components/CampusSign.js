@@ -61,7 +61,6 @@ class CampusSign extends HTMLElement {
       this.attachShadow({ mode: 'open' });
     }
 
-    // Si el usuario ya proveyó hijos en el slot default, no generamos los ítems default
     const hasSlottedItems = [...this.childNodes].some(
       n => n.nodeType === Node.ELEMENT_NODE && n.slot !== 'footer'
     );

@@ -46,8 +46,13 @@ class InfoPanel extends HTMLElement {
 
   _render() {
     // Ruta relativa a la imagen default (ajustar si cambia la estructura)
-    const defaultImgSrc = this.getAttribute('img-src') || '../assets/stop-acoso.jpg';
-    const defaultImgAlt = this.getAttribute('img-alt') || 'Stop Acoso';
+    // Ruta segura para GitHub Pages y cualquier servidor
+const defaultImgSrc =
+  this.getAttribute('img-src') ||
+  new URL('../assets/stop-acoso.jpg', import.meta.url).href;
+
+const defaultImgAlt =
+  this.getAttribute('img-alt') || 'Stop Acoso';
 
     this.shadowRoot.innerHTML = `
       <style>
