@@ -1,0 +1,51 @@
+/* ─── Reset ──────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ─── Body ───────────────────────────────────────────────────────────────── */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #e8f8ff 0%, #d8f1ff 100%);
+}
+
+/* ─── Escena ─────────────────────────────────────────────────────────────── */
+.scene {
+  width: 95%;
+  max-width: 1300px;
+  height: 700px;
+  border-radius: 25px;
+  overflow: hidden;
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  position: relative;
+  background: linear-gradient(
+    to bottom,
+    #c7f2ff 0%,
+    #bfefff 55%,
+    #9fdcf5 55%,
+    #9fdcf5 70%,
+    #bfe7a1 70%,
+    #bfe7a1 100%
+  );
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* ─── Dimensiones de componentes ─────────────────────────────────────────── */
+info-panel {
+  width: 320px;
+  flex-shrink: 0;
+}
+
+campus-sign {
+  flex: 1;
+}
